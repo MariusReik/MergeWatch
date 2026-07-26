@@ -1,0 +1,5 @@
+/mergewatch-issues.sh
+/bootstrap-repo.sh
+node_modules/
+.env
+*.pem
