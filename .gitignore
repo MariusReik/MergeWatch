@@ -1,5 +1,21 @@
-/mergewatch-issues.sh
-/bootstrap-repo.sh
+# dependencies
 node_modules/
+
+# build output
+dist/
+coverage/
+
+# secrets — never commit these (GitHub App private key, env)
 .env
+.env.*
 *.pem
+
+# setup scripts (kept locally, not part of the project)
+/mergewatch-issues.sh
+/bootstrap-*.sh
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.log
